@@ -36,7 +36,7 @@ class App extends Component{
     render(){
         return(
             <div className="container">
-                <img src={biscoito} className="img" />
+               <img src={biscoito} className="img" alt="Biscoito da sorte" />
                 <Botao nome="Abrir biscoito"
                 acaoBtn={this.quebraBiscoito}/>
                 <h3 className="textoFrase">
